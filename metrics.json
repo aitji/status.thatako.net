@@ -1,35 +1,35 @@
 {
   "go.thatako.net": [
     {
-      "t": 1796276635,
-      "ms": 82,
+      "t": 1796365597,
+      "ms": 96,
       "up": true
     }
   ],
   "thatako.net": [
     {
-      "t": 1796276635,
-      "ms": 872,
+      "t": 1796365597,
+      "ms": 845,
       "up": true
     }
   ],
   "status.thatako.net": [
     {
-      "t": 1796276635,
-      "ms": 92,
+      "t": 1796365597,
+      "ms": 65,
       "up": true
     }
   ],
   "workers.thatako.net": [
     {
-      "t": 1796276635,
-      "ms": 77,
+      "t": 1796365597,
+      "ms": 142,
       "up": true
     }
   ],
   "workers.thatako.net/dns": [
     {
-      "t": 1796276635,
+      "t": 1796365597,
       "ms": 43,
       "up": true
     }
