@@ -1,10 +1,5 @@
 {
   "go.thatako.net": {
-    "2026-11-09": {
-      "uptime": 100,
-      "checks": 3,
-      "down": 0
-    },
     "2026-11-10": {
       "uptime": 100,
       "checks": 4,
@@ -156,17 +151,17 @@
       "down": 0
     },
     "2026-12-10": {
+      "uptime": 100,
+      "checks": 1,
+      "down": 0
+    },
+    "2026-12-11": {
       "uptime": 100,
       "checks": 1,
       "down": 0
     }
   },
   "thatako.net": {
-    "2026-11-09": {
-      "uptime": 100,
-      "checks": 3,
-      "down": 0
-    },
     "2026-11-10": {
       "uptime": 100,
       "checks": 4,
@@ -318,17 +313,17 @@
       "down": 0
     },
     "2026-12-10": {
+      "uptime": 100,
+      "checks": 1,
+      "down": 0
+    },
+    "2026-12-11": {
       "uptime": 100,
       "checks": 1,
       "down": 0
     }
   },
   "status.thatako.net": {
-    "2026-11-09": {
-      "uptime": 100,
-      "checks": 3,
-      "down": 0
-    },
     "2026-11-10": {
       "uptime": 100,
       "checks": 4,
@@ -480,17 +475,17 @@
       "down": 0
     },
     "2026-12-10": {
+      "uptime": 100,
+      "checks": 1,
+      "down": 0
+    },
+    "2026-12-11": {
       "uptime": 100,
       "checks": 1,
       "down": 0
     }
   },
   "workers.thatako.net": {
-    "2026-11-09": {
-      "uptime": 100,
-      "checks": 3,
-      "down": 0
-    },
     "2026-11-10": {
       "uptime": 100,
       "checks": 4,
@@ -642,17 +637,17 @@
       "down": 0
     },
     "2026-12-10": {
+      "uptime": 100,
+      "checks": 1,
+      "down": 0
+    },
+    "2026-12-11": {
       "uptime": 100,
       "checks": 1,
       "down": 0
     }
   },
   "workers.thatako.net/dns": {
-    "2026-11-09": {
-      "uptime": 100,
-      "checks": 3,
-      "down": 0
-    },
     "2026-11-10": {
       "uptime": 100,
       "checks": 4,
@@ -804,6 +799,11 @@
       "down": 0
     },
     "2026-12-10": {
+      "uptime": 100,
+      "checks": 1,
+      "down": 0
+    },
+    "2026-12-11": {
       "uptime": 100,
       "checks": 1,
       "down": 0
